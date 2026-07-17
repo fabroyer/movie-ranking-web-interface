@@ -21,10 +21,13 @@ The project was completed as part of the OpenClassrooms Python Developer program
 
 ## Prerequisites
 
-This application requires the OCMovies API running locally on:
-http://localhost:8000
+This project requires the official OCMovies API, which is not included in this repository.
+The application retrieves all movie data from this API.
+The OCMovies API is maintained separately by OpenClassrooms.
+Depending on your Python version, you may need to use an older Python release to run the API.
 
-The API was provided as part of the OpenClassrooms training project and is not included in this repository.
+Official repository:
+https://github.com/OpenClassrooms-Student-Center/OCMovies-API-EN-FR
 
 ## Installation
 
@@ -37,7 +40,10 @@ The API was provided as part of the OpenClassrooms training project and is not i
 
 ### Start the API
 
-Follow the setup instructions provided in the OCMovies API project.
+Follow the installation instructions provided in the API repository.
+
+The API must be running on:
+http://localhost:8000
 
 ### Open the Application
 
